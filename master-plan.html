@@ -525,9 +525,11 @@ a.info-item__value:hover{color:var(--accent-deep)}
 .visual__card{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md);background:#fff;border:1px solid rgba(255,255,255,.7)}
 .visual__card img{width:100%;height:420px;object-fit:cover;display:block;transition:transform 1.1s var(--ease)}
 .visual__grid--single .visual__card img{height:min(62vw,620px)}
+.visual__card--wide{grid-column:span 2}
+.visual__card--wide img{height:min(50vw,560px)}
 .visual__card:hover img{transform:scale(1.03)}
 .visual__cap{padding:16px 20px;font-size:14px;font-weight:600;color:var(--ink-soft)}
-@media (max-width:860px){.visual__grid{grid-template-columns:1fr}.visual__card img{height:300px}.visual__grid--single .visual__card img{height:320px}}
+@media (max-width:860px){.visual__grid{grid-template-columns:1fr}.visual__card img{height:300px}.visual__grid--single .visual__card img{height:320px}.visual__card--wide{grid-column:span 1}.visual__card--wide img{height:320px}}
 /* ---------- Footer ---------- */
 .footer{background:#23252F;color:#C9CBD6;position:relative;overflow:hidden}
 .footer::before{
@@ -724,12 +726,16 @@ a.info-item__value:hover{color:var(--accent-deep)}
   <div class="container">
     <div class="visual__grid">
       <figure class="visual__card glass" data-reveal style="--rd:0s">
-        <img src="foto2.png" alt="Мастер-план территории — визуализация развития" loading="lazy">
+        <img src="foto3.png" alt="Мастер-план территории — визуализация развития" loading="lazy">
         <figcaption class="visual__cap">Визуализация концепции развития территории</figcaption>
       </figure>
       <figure class="visual__card glass" data-reveal style="--rd:.12s">
-        <img src="foto3.png" alt="Мастер-план территории — планировочное решение" loading="lazy">
+        <img src="foto2.png" alt="Мастер-план территории — планировочное решение" loading="lazy">
         <figcaption class="visual__cap">Планировочное решение и структура пространства</figcaption>
+      </figure>
+      <figure class="visual__card glass visual__card--wide" data-reveal style="--rd:.24s">
+        <img src="foto1.png" alt="Мастер-план территории — общий вид" loading="lazy">
+        <figcaption class="visual__cap">Общий вид и ключевые параметры развития территории</figcaption>
       </figure>
     </div>
   </div>
